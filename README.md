@@ -125,7 +125,13 @@
 ## 🧠 Problem solving
 
 <p align="center">
-  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://leetcard.jacoblin.cool/AbhinavjainCoder?theme=dark&font=Fira%20Code&ext=contest&hide=ranking,ext-contest-ranking" alt="LeetCode stats"/></a>
+  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://leetcard.jacoblin.cool/AbhinavjainCoder?theme=dark&font=Fira%20Code&hide=ranking" alt="LeetCode stats"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Contest_Rating-1588-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1a1a" alt="LeetCode contest rating 1588"/>
+  <img src="https://img.shields.io/badge/Highest_Rating-1691-FFA116?style=for-the-badge&labelColor=1a1a1a" alt="Highest contest rating 1691"/>
+  <img src="https://img.shields.io/badge/Top-26.48%25-FFA116?style=for-the-badge&labelColor=1a1a1a" alt="Top 26.48% in contests"/>
 </p>
 ---
 
