@@ -85,9 +85,9 @@
     <td align="center"><b>⚙️ Backend</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring&theme=dark" alt="Backend"/><br/>
-      <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"/>
-      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=postman&logoColor=white" alt="REST APIs"/>
-      <img src="https://img.shields.io/badge/JWT_%2F_OAuth2-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT / OAuth2"/>
+      <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify"/>
+      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs"/>
+      <img src="https://img.shields.io/badge/JWT_%2F_OAuth2-D63AFF?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT / OAuth2"/>
     </td>
   </tr>
   <tr>
