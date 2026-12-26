@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/%F0%9F%8F%86_Amazon_HackOn_2025-Top_50_of_55,000%2B_teams-FF9900?style=flat-square&labelColor=232F3E" alt="Amazon HackOn 2025 Finalist"/>
   <img src="https://img.shields.io/badge/%F0%9F%A7%A9_DSA-1000%2B_solved-FFA116?style=flat-square&labelColor=1a1a1a" alt="1000+ DSA problems"/>
   <img src="https://img.shields.io/badge/%F0%9F%8E%93_B.Tech_CSE-CGPA_8.93-36BCF7?style=flat-square&labelColor=1a1a1a" alt="B.Tech CSE CGPA 8.93"/>
-  <img src="https://komarev.com/ghpvc/?username=Abhinav-Coder-jain&style=flat-square&color=8E7CFF&label=Profile+views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Abhinav-Coder-jain&base=500&style=flat-square&color=8E7CFF&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
