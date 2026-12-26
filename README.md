@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abhinav%20Jain&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Cloud%20%26%20DevOps&descAlignY=58&descSize=18" alt="Abhinav Jain"/>
+  <img src="./assets/header.svg" width="100%" alt="Abhinav Jain · Software Engineer @ Recruit CRM"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Abhinav-Coder-jain">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+production+web+products+end+to+end;Next.js+%E2%80%A2+Node.js+%E2%80%A2+FastAPI+%E2%80%A2+Spring+Boot;Agentic+AI+with+LangChain+%26+LangGraph;Shipping+on+AWS+with+Docker+%26+CI%2FCD;Amazon+HackOn+2025+Finalist+%F0%9F%8F%86" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=760&lines=Software+Engineer+%40+Recruit+CRM;Building+production+web+products+end+to+end;Next.js+%E2%80%A2+Node.js+%E2%80%A2+FastAPI+%E2%80%A2+Spring+Boot;Agentic+AI+with+LangChain+%26+LangGraph;Shipping+on+AWS+with+Docker+%26+CI%2FCD;Amazon+HackOn+2025+Finalist+%F0%9F%8F%86" alt="Typing intro"/>
   </a>
 </p>
 
@@ -133,5 +133,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer"/>
+  <img src="./assets/footer.svg" width="100%" alt=""/>
 </p>
