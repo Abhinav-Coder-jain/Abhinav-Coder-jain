@@ -111,7 +111,19 @@
     <td align="center"><b>☁️ Cloud & DevOps</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,githubactions,linux&theme=dark" alt="Cloud and DevOps"/><br/>
-      <sub>AWS: EC2 · ECS · EKS · S3 · CloudFront · Lambda · ACM · Load Balancers · Datadog monitoring</sub>
+      <img src="https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS EC2"/>
+      <img src="https://img.shields.io/badge/AWS-ECS-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS ECS"/>
+      <img src="https://img.shields.io/badge/AWS-EKS-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS EKS"/>
+      <img src="https://img.shields.io/badge/AWS-S3-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS S3"/>
+      <img src="https://img.shields.io/badge/AWS-Lambda-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS Lambda"/><br/>
+      <img src="https://img.shields.io/badge/AWS-CloudFront-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS CloudFront"/>
+      <img src="https://img.shields.io/badge/AWS-ACM_%2F_SSL-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS ACM"/>
+      <img src="https://img.shields.io/badge/AWS-Load_Balancer-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS Load Balancer"/>
+      <img src="https://img.shields.io/badge/AWS-Secrets_Manager-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS Secrets Manager"/><br/>
+      <img src="https://img.shields.io/badge/CI%2FCD_Pipelines-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD Pipelines"/>
+      <img src="https://img.shields.io/badge/Containerisation-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Containerisation"/>
+      <img src="https://img.shields.io/badge/Datadog_Monitoring-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog Monitoring"/>
+      <img src="https://img.shields.io/badge/Custom_Domains_%26_DNS-0E75B6?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Custom Domains and DNS"/>
     </td>
   </tr>
   <tr>
