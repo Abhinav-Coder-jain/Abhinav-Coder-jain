@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="100%" stop-color="#8E7CFF"/>
+    </linearGradient>
+    <style>
+      .name { font: 700 64px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; opacity: 0; animation: rise 1s ease-out 0.2s forwards; }
+      .role { font: 600 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); opacity: 0; animation: rise 1s ease-out 0.7s forwards; }
+      .tag { font: 400 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #cfe8f5; opacity: 0; animation: rise 1s ease-out 1.2s forwards; }
+      .wave1 { animation: drift 9s ease-in-out infinite alternate; }
+      .wave2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+      .dot { fill: #36BCF7; animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+
+  <g class="wave1" opacity="0.18">
+    <path d="M0 230 C 150 190, 300 270, 450 230 S 750 190, 900 230 S 1200 270, 1350 230 L 1350 280 L 0 280 Z" fill="#36BCF7"/>
+  </g>
+  <g class="wave2" opacity="0.14">
+    <path d="M0 250 C 200 215, 350 285, 550 250 S 900 215, 1100 250 S 1300 285, 1400 250 L 1400 280 L 0 280 Z" fill="#8E7CFF"/>
+  </g>
+
+  <circle class="dot" cx="90" cy="60" r="4"/>
+  <circle class="dot" cx="1110" cy="70" r="4" style="animation-delay:0.8s"/>
+  <circle class="dot" cx="1040" cy="200" r="3" style="animation-delay:1.6s"/>
+  <circle class="dot" cx="160" cy="190" r="3" style="animation-delay:1.2s"/>
+
+  <text class="name" x="600" y="110" text-anchor="middle">Abhinav Jain</text>
+  <text class="role" x="600" y="158" text-anchor="middle">Software Engineer @ Recruit CRM</text>
+  <text class="tag" x="600" y="196" text-anchor="middle">Full-Stack  •  Agentic AI  •  Cloud &amp; DevOps</text>
+</svg>
