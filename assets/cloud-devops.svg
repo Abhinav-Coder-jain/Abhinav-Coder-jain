@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="256" viewBox="0 0 640 256">
+  <defs>
+    <linearGradient id="devops" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="100%" stop-color="#8E7CFF"/>
+    </linearGradient>
+    <style>
+      .label { font: 700 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; letter-spacing: 2px; }
+      .tile { fill: #242938; stroke: #30363d; stroke-width: 1; }
+      .name { font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+      .sub { font: 400 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; }
+      .t { animation: in 0.5s ease-out both; }
+      @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <text class="label" x="0" y="14">AWS</text>
+
+  <g class="t" style="animation-delay:0.05s"><rect class="tile" x="0" y="24" width="120" height="60" rx="12"/><rect x="12" y="78" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="60" y="49" text-anchor="middle">EC2</text><text class="sub" x="60" y="66" text-anchor="middle">Compute</text></g>
+  <g class="t" style="animation-delay:0.15s"><rect class="tile" x="130" y="24" width="120" height="60" rx="12"/><rect x="142" y="78" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="190" y="49" text-anchor="middle">ECS</text><text class="sub" x="190" y="66" text-anchor="middle">Containers</text></g>
+  <g class="t" style="animation-delay:0.25s"><rect class="tile" x="260" y="24" width="120" height="60" rx="12"/><rect x="272" y="78" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="320" y="49" text-anchor="middle">EKS</text><text class="sub" x="320" y="66" text-anchor="middle">Kubernetes</text></g>
+  <g class="t" style="animation-delay:0.35s"><rect class="tile" x="390" y="24" width="120" height="60" rx="12"/><rect x="402" y="78" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="450" y="49" text-anchor="middle">Lambda</text><text class="sub" x="450" y="66" text-anchor="middle">Serverless</text></g>
+  <g class="t" style="animation-delay:0.45s"><rect class="tile" x="520" y="24" width="120" height="60" rx="12"/><rect x="532" y="78" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="580" y="49" text-anchor="middle">S3</text><text class="sub" x="580" y="66" text-anchor="middle">Storage</text></g>
+
+  <g class="t" style="animation-delay:0.55s"><rect class="tile" x="0" y="94" width="120" height="60" rx="12"/><rect x="12" y="148" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="60" y="119" text-anchor="middle">CloudFront</text><text class="sub" x="60" y="136" text-anchor="middle">CDN</text></g>
+  <g class="t" style="animation-delay:0.65s"><rect class="tile" x="130" y="94" width="120" height="60" rx="12"/><rect x="142" y="148" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="190" y="119" text-anchor="middle">ACM</text><text class="sub" x="190" y="136" text-anchor="middle">SSL certificates</text></g>
+  <g class="t" style="animation-delay:0.75s"><rect class="tile" x="260" y="94" width="120" height="60" rx="12"/><rect x="272" y="148" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="320" y="119" text-anchor="middle">ALB</text><text class="sub" x="320" y="136" text-anchor="middle">Load balancing</text></g>
+  <g class="t" style="animation-delay:0.85s"><rect class="tile" x="390" y="94" width="120" height="60" rx="12"/><rect x="402" y="148" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="450" y="119" text-anchor="middle">Secrets</text><text class="sub" x="450" y="136" text-anchor="middle">Secrets Manager</text></g>
+  <g class="t" style="animation-delay:0.9s"><rect class="tile" x="520" y="94" width="120" height="60" rx="12"/><rect x="532" y="148" width="96" height="3" rx="1.5" fill="#FF9900"/><text class="name" x="580" y="119" text-anchor="middle">Accelerator</text><text class="sub" x="580" y="136" text-anchor="middle">Global Accelerator</text></g>
+
+  <text class="label" x="0" y="184">DEVOPS</text>
+
+  <g class="t" style="animation-delay:0.95s"><rect class="tile" x="0" y="194" width="150" height="60" rx="12"/><rect x="12" y="248" width="126" height="3" rx="1.5" fill="url(#devops)"/><text class="name" x="75" y="219" text-anchor="middle">CI/CD</text><text class="sub" x="75" y="236" text-anchor="middle">Jenkins · GitHub Actions</text></g>
+  <g class="t" style="animation-delay:1.05s"><rect class="tile" x="163" y="194" width="150" height="60" rx="12"/><rect x="175" y="248" width="126" height="3" rx="1.5" fill="url(#devops)"/><text class="name" x="238" y="219" text-anchor="middle">Containers</text><text class="sub" x="238" y="236" text-anchor="middle">Docker · Kubernetes</text></g>
+  <g class="t" style="animation-delay:1.15s"><rect class="tile" x="326" y="194" width="150" height="60" rx="12"/><rect x="338" y="248" width="126" height="3" rx="1.5" fill="url(#devops)"/><text class="name" x="401" y="219" text-anchor="middle">Monitoring</text><text class="sub" x="401" y="236" text-anchor="middle">Datadog</text></g>
+  <g class="t" style="animation-delay:1.25s"><rect class="tile" x="490" y="194" width="150" height="60" rx="12"/><rect x="502" y="248" width="126" height="3" rx="1.5" fill="url(#devops)"/><text class="name" x="565" y="219" text-anchor="middle">Domains</text><text class="sub" x="565" y="236" text-anchor="middle">DNS · SSL · Routing</text></g>
+</svg>
