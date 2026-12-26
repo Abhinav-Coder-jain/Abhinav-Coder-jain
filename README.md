@@ -128,6 +128,10 @@
   <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://leetcard.jacoblin.cool/AbhinavjainCoder?theme=dark&font=Fira%20Code" alt="LeetCode stats"/></a>
 </p>
 
+<p align="center">
+  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="./assets/leetcode-2025.svg" width="700" alt="LeetCode 2025: 731 submissions, 221 active days, 81-day max streak"/></a>
+</p>
+
 ---
 
 ## 📌 Featured projects
