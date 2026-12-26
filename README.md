@@ -9,10 +9,17 @@
 </p>
 
 <p align="center">
-  <a href="mailto:luckyabhinav2002@gmail.com"><img src="https://img.shields.io/badge/Email-luckyabhinav2002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Amazon%20HackOn%202025-Finalist-FF9900?style=for-the-badge&logo=amazon&logoColor=white" alt="Amazon HackOn 2025 Finalist"/>
-  <img src="https://img.shields.io/badge/DSA-1000%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="1000+ DSA problems"/>
-  <img src="https://komarev.com/ghpvc/?username=Abhinav-Coder-jain&style=for-the-badge&color=0e75b6&label=Profile+Views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/abhinav-jain-27386b376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:luckyabhinav2002@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Abhinav-Coder-jain?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Amazon_HackOn_2025-Top_50_of_55,000%2B_teams-FF9900?style=flat-square&labelColor=232F3E" alt="Amazon HackOn 2025 Finalist"/>
+  <img src="https://img.shields.io/badge/%F0%9F%A7%A9_DSA-1000%2B_solved-FFA116?style=flat-square&labelColor=1a1a1a" alt="1000+ DSA problems"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93_B.Tech_CSE-CGPA_8.93-36BCF7?style=flat-square&labelColor=1a1a1a" alt="B.Tech CSE CGPA 8.93"/>
+  <img src="https://komarev.com/ghpvc/?username=Abhinav-Coder-jain&style=flat-square&color=8E7CFF&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
@@ -115,6 +122,14 @@
 
 ---
 
+## 🧠 Problem solving
+
+<p align="center">
+  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://leetcard.jacoblin.cool/AbhinavjainCoder?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/></a>
+</p>
+
+---
+
 ## 📌 Featured projects
 
 | Project | What it is | Stack |
@@ -129,7 +144,7 @@
 
 <p align="center">
   <i>Open to Software Engineer roles: full-stack, backend and AI engineering.</i><br/>
-  📫 <a href="mailto:luckyabhinav2002@gmail.com">luckyabhinav2002@gmail.com</a>
+  📫 <a href="mailto:luckyabhinav2002@gmail.com">luckyabhinav2002@gmail.com</a> · 💼 <a href="https://www.linkedin.com/in/abhinav-jain-27386b376">LinkedIn</a> · 🧩 <a href="https://leetcode.com/u/AbhinavjainCoder/">LeetCode</a>
 </p>
 
 <p align="center">
