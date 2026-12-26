@@ -38,7 +38,7 @@
 ## 💼 Experience
 
 <details open>
-<summary><b>Software Engineer · Recruit CRM</b> (Remote)</summary>
+<summary><b>Software Engineer · Recruit CRM</b></summary>
 <br/>
 
 - Delivered key features for **RecruitCraft**, a no-code website builder where recruitment agencies build full websites and career pages with **drag-and-drop components, reusable templates and AI-powered website generation**.
