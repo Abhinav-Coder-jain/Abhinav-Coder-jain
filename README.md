@@ -38,7 +38,7 @@
 ## 💼 Experience
 
 <details open>
-<summary><b>Software Engineer · Recruit CRM</b></summary>
+<summary><b>Software Engineer · Recruit CRM</b> (Remote)</summary>
 <br/>
 
 - Delivered key features for **RecruitCraft**, a no-code website builder where recruitment agencies build full websites and career pages with **drag-and-drop components, reusable templates and AI-powered website generation**.
@@ -125,7 +125,7 @@
 ## 🧠 Problem solving
 
 <p align="center">
-  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://leetcard.jacoblin.cool/AbhinavjainCoder?theme=dark&font=Fira%20Code" alt="LeetCode stats"/></a>
+  <a href="https://leetcode.com/u/AbhinavjainCoder/"><img src="https://leetcard.jacoblin.cool/AbhinavjainCoder?theme=dark&font=Fira%20Code&ext=contest&hide=ranking,ext-contest-ranking" alt="LeetCode stats"/></a>
 </p>
 ---
 
